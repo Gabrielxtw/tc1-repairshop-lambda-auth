@@ -1,0 +1,28 @@
+# Dependencies and build output (Node.js, Python, .NET)
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+bin/
+obj/
+dist/
+build/
+
+# Deployment packages and deploy tool caches
+*.zip
+.aws-sam/
+.serverless/
+
+# Terraform local files, if the deploy uses Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+
+# Local secrets and editor files
+.env
+.env.*
+!.env.example
+.idea/
+.DS_Store
